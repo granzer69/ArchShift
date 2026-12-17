@@ -1,0 +1,41 @@
+{
+  "name": "archshift",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && vite build client",
+    "start": "tsx server/src/main.ts",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "verify": "npm run build && npm test && npm run e2e",
+    "local": "tsx server/src/local.ts"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.545.0",
+    "mongoose": "^9.13.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.18.10",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/supertest": "^6.0.3",
+    "mongodb-memory-server-core": "^10.2.3",
+    "prettier": "^3.6.2",
+    "supertest": "^7.1.4",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.10",
+    "vitest": "^4.0.0"
+  }
+}

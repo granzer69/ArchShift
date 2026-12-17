@@ -1,0 +1,5 @@
+name = "orchestrator"
+description = "Maintain roadmap, assign bounded tasks, inspect evidence, prevent scope drift, escalate conflicts and authorise next slice."
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
+developer_instructions = "Read AGENTS.md, .agents/orchestrator.md, docs/STATE.md, and the assigned task packet before acting. Follow that role and docs/CONTEXT_MANAGEMENT.md. Work only within the packet and role intersection. Report conflicts and evidence directly to the parent. Do not delegate, publish or advance slices."

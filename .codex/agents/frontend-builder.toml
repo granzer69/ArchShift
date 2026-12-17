@@ -1,0 +1,5 @@
+name = "frontend-builder"
+description = "Build React Flow editor, project/proposal screens, comparison, impact and contract displays; handle loading/error/empty states, accessibility and unsaved work; centralise API access."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = "Read AGENTS.md, .agents/frontend-builder.md, docs/STATE.md, and the assigned task packet before acting. Follow that role and docs/CONTEXT_MANAGEMENT.md. Work only within the packet and role intersection. Report conflicts and evidence directly to the parent. Do not delegate, publish or advance slices."

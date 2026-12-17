@@ -1,0 +1,206 @@
+.studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 266px;
+  min-width: 0;
+  border: 1px solid #dbe2e7;
+  border-radius: 14px;
+  overflow: hidden;
+  background: white;
+  color: #23344a;
+}
+.studio .map {
+  height: clamp(510px, 69vh, 860px);
+  position: relative;
+  background: #f6f9fb;
+}
+.map-tools,
+.map-tools span,
+.studio button:not(.react-flow__controls-button) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.map-tools {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  justify-content: space-between;
+  pointer-events: none;
+  font-size: 12px;
+  color: #53657a;
+  flex-wrap: wrap;
+}
+.map-tools span {
+  background: #f6f9fb;
+  padding: 5px;
+}
+.map-tools button {
+  pointer-events: auto;
+}
+.studio button:not(.react-flow__controls-button) {
+  border: 1px solid #cfdbe0;
+  background: white;
+  color: #1b4150;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.studio button:not(.react-flow__controls-button):hover {
+  background: #e9f9f5;
+}
+.studio .react-flow__controls-button {
+  border-radius: 0;
+  padding: 4px;
+  color: #345;
+}
+.studio button:disabled {
+  opacity: 0.55;
+}
+.empty-map {
+  position: absolute;
+  inset: 20%;
+  pointer-events: none;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+  gap: 12px;
+  color: #5c7286;
+  font-size: 14px;
+}
+.empty-map strong {
+  color: #1c3149;
+  font-size: 19px;
+}
+.inspector {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: clamp(510px, 69vh, 860px);
+  overflow: auto;
+  border-left: 1px solid #dbe2e7;
+}
+.inspector h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.inspector label {
+  display: block;
+  text-transform: capitalize;
+  font-size: 12px;
+  color: #485b6e;
+  font-weight: 550;
+  min-width: 0;
+}
+.inspector input:not([type="checkbox"]),
+.inspector select {
+  display: block;
+  margin-top: 5px;
+  border: 1px solid #cfdae1;
+  border-radius: 7px;
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+  color: #1e3248;
+  background: #fff;
+}
+.inspector fieldset {
+  display: grid;
+  gap: 10px;
+  border: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.inspector legend,
+.inspector summary {
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  padding-bottom: 8px;
+}
+.inspector .uuid {
+  font: 10px monospace;
+  color: #516376;
+  overflow-wrap: anywhere;
+}
+.studio button.remove-item {
+  color: #a32e2e;
+}
+.tag-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.arch-card {
+  --tone: #007c76;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  background: #fff;
+  border-radius: 10px;
+  width: 188px;
+  border: 1px solid #c9d5df;
+  box-shadow: 0 3px 8px #1825350d;
+  color: var(--tone);
+}
+.arch-card.DATABASE,
+.arch-card.CACHE {
+  --tone: #92561a;
+}
+.arch-card.FRONTEND {
+  --tone: #5254bb;
+}
+.arch-card.QUEUE {
+  --tone: #2661ae;
+}
+.arch-card.EXTERNAL {
+  --tone: #a03669;
+}
+.arch-card small {
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.arch-card strong {
+  display: block;
+  font-size: 14px;
+  color: #1d2f47;
+  max-width: 126px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.arch-card .react-flow__handle {
+  background: var(--tone);
+  width: 10px;
+  height: 10px;
+  border: 2px solid white;
+}
+.lit .arch-card {
+  background: #dbfaf2;
+  border-color: #0e9584;
+}
+.chosen .arch-card {
+  outline: 2px solid var(--tone);
+  outline-offset: 1px;
+}
+@media (max-width: 800px) {
+  .studio {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .studio .map {
+    height: 440px;
+  }
+  .inspector {
+    border-left: none;
+    border-top: 1px solid #dbe2e7;
+    max-height: none;
+  }
+}

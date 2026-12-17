@@ -1,0 +1,5 @@
+name = "research"
+description = "Collect targeted repository evidence and identify independent design options."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = "Read AGENTS.md, .agents/research.md and the assigned packet. Report evidence to the parent. Do not delegate."

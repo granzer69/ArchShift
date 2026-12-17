@@ -1,0 +1,161 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #182830;
+  background: #f7f8f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #182830;
+  --muted: #4f6268;
+  --line: #dce3dd;
+  --paper: #fffefa;
+  --teal: #08685e;
+  --soft-teal: #e0f1e9;
+}
+* {box-sizing: border-box}
+body {margin: 0; min-width: 320px}
+h1, h2, h3, p {margin: 0}
+h1, h2, h3 {line-height: 1.14; overflow-wrap: anywhere}
+p {line-height: 1.55}
+button, input, select, textarea {font: inherit}
+button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 38px; max-width: 100%; padding: 7px 13px;
+  border: 1px solid #cbd7d2; border-radius: 8px; color: #263c43; background: var(--paper);
+  font-size: 13px; line-height: 1.25; font-weight: 650; cursor: pointer;
+}
+button svg {flex-shrink: 0}
+button:hover:not(:disabled) {background: #eef5ef; border-color: #afd0c3}
+button:disabled {opacity: .6; cursor: not-allowed}
+button.primary {border-color: #08685e; background: #08685e; color: #fff}
+button.primary:hover:not(:disabled) {border-color: #075a52; background: #075a52}
+button.danger {border-color: #9d3831; background: #9d3831; color: white}
+button.danger:hover:not(:disabled) {border-color: #822b25; background: #822b25}
+button.icon-button {width: 38px; padding: 6px; flex-shrink: 0}
+button.text-button {border-color: transparent; background: transparent; color: #25594f; padding-inline: 0}
+button.text-button:hover:not(:disabled) {border-color: transparent; background: transparent; text-decoration: underline}
+:where(a, button, input, textarea, select, summary):focus-visible {outline: 3px solid #2b8b9d; outline-offset: 3px}
+.workspace-main:focus {outline: none}
+.skip-link {position: fixed; left: 1rem; top: .75rem; z-index: 50; padding: .7rem 1rem; background: white; color: var(--ink); border-radius: 8px; transform: translateY(-200%)}
+.skip-link:focus {transform: none}
+.brand {display: flex; align-items: center; gap: 10px; color: #f4f8f4; font-size: 22px; line-height: 1; letter-spacing: -.06em}
+.brand-mark {width: 36px; height: 36px; display: grid; place-items: center; color: #133934; background: #a9e5cf; border: 1px solid #c5eddf; border-radius: 10px}
+.local-label {display: inline-flex; gap: 8px; align-items: center; white-space: nowrap; color: #d8e7e5; font-size: 13px; font-weight: 600}
+.local-label span {width: 7px; height: 7px; border-radius: 100%; background: #8bddbd}
+.signin-page {
+  min-height: 100vh; color: #eef6f1;
+  background-color: #172830;
+  background-image: radial-gradient(circle at 22% 64%, #24544975, transparent 58%), radial-gradient(circle at 1px 1px, #a1d5c21d 1px, transparent 0);
+  background-size: auto, 23px 23px;
+}
+.signin-header {margin: 0 auto; max-width: 1470px; display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 27px clamp(20px, 5vw, 84px)}
+.signin-layout {max-width: 1290px; min-height: min(740px, calc(100vh - 120px)); margin: auto; padding: 40px clamp(20px, 5vw, 84px) 80px; display: grid; grid-template-columns: 1.3fr minmax(325px, 1fr); gap: clamp(32px, 7vw, 104px); align-items: center}
+.signin-story h1 {font-size: clamp(47px, 5.55vw, 87px); font-weight: 675; line-height: 1.02; letter-spacing: -.069em; margin-block: 22px 23px}
+.signin-story p {color: #cfdfdb; font-size: clamp(16px, 1.8vw, 21px); max-width: 28em}
+.eyebrow {color: #a8e4d0; display: inline-flex; align-items: center; gap: 9px; font-weight: 650; font-size: 13px}
+.sign-in-diagram {display: flex; align-items: center; gap: clamp(3px, 1vw, 14px); margin-top: 34px; color: #9ac4b8}
+.sign-in-diagram div {display: flex; min-width: 0; gap: 8px; align-items: center; border: 1px solid #54716c; border-radius: 9px; background: #1c3337; padding: clamp(8px, 1vw, 13px); color: #e1f2eb; font-size: 12px}
+.sign-in-diagram div svg {color: #a0e2cc}
+.signin-card {background: var(--paper); color: var(--ink); padding: clamp(24px, 3.5vw, 49px); border-radius: 22px; box-shadow: 0 20px 80px #101c24a0; border: 1px solid #e3eee4}
+.card-mark, .welcome-mark {display: grid; place-items: center; width: 47px; height: 47px; border-radius: 12px; color: var(--teal); background: var(--soft-teal); margin-bottom: 18px}
+.signin-card h2 {font-size: clamp(24px, 2.9vw, 33px); letter-spacing: -.05em; margin-bottom: 9px}
+.signin-card p {font-size: 14px; color: var(--muted); margin-bottom: 24px}
+.signin-card label, dialog label {font-size: 13px; font-weight: 650; display: grid; gap: 8px}
+.signin-card input, dialog input, dialog textarea {min-width: 0; width: 100%; color: var(--ink); background: white; border: 1px solid #acbeb7; border-radius: 7px; padding: 10px 12px}
+.signin-card > button {width: 100%; min-height: 44px; margin-top: 17px; justify-content: space-between}
+.signin-card small {margin-top: 21px; color: var(--muted); display: flex; align-items: center; gap: 6px; font-size: 12px}
+.signin-card .form-error {color: #922d24; margin: 10px 0 0}
+.topbar {min-height: 68px; background: #172830; padding: 12px clamp(16px, 2.6vw, 35px); display: flex; justify-content: space-between; gap: 10px; align-items: center}
+.topbar-right {display: flex; align-items: center; gap: 24px}
+.topbar button {color: #eef6f4; background: #233b43; border-color: #4b6168; min-height: 36px}
+.topbar button:hover:not(:disabled) {background: #314b50; border-color: #a1c5bf}
+.workspace {display: grid; grid-template-columns: minmax(170px, 224px) minmax(0, 1fr); min-height: calc(100vh - 68px)}
+.sidebar {background: #f0f3ed; padding: 23px 13px; border-right: 1px solid var(--line); min-width: 0}
+.sidebar-title {display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 5px; margin-bottom: 13px}
+.sidebar-title h2 {font-size: 15px; color: #283d41}
+.sidebar-title button {background: transparent}
+.sidebar nav {display: grid; gap: 5px}
+.sidebar .project-link {display: grid; grid-template-columns: auto 1fr auto; text-align: left; gap: 8px; color: #263c43; border-color: transparent; background: transparent; padding: 7px; min-width: 0}
+.project-link > span:nth-child(2) {overflow-wrap: anywhere}
+.sidebar .project-link.active {background: #dfede4; border-color: #bdd8ca; color: #0c524a}
+.project-mark {width: 30px; height: 30px; display: grid; place-items: center; color: #306959; border-radius: 7px; background: #e8f2eb; border: 1px solid #c7d8ce}
+.sidebar-empty {color: var(--muted); font-size: 13px; margin: 13px 6px}
+.workspace-main {width: 100%; max-width: 1720px; min-width: 0; padding: clamp(17px, 2.8vw, 40px)}
+.welcome {display: flex; align-items: center; flex-direction: column; text-align: center; justify-content: center; margin-top: 16px; min-height: min(490px, 68vh); border: 1px solid var(--line); border-radius: 15px; padding: 30px 22px; background: radial-gradient(circle at 1px 1px, #cfdad180 1px, transparent 0) 0 0 / 23px 23px, var(--paper)}
+.welcome h1 {font-size: clamp(29px, 4vw, 49px); letter-spacing: -.06em}
+.welcome p {margin: 12px 0 24px; max-width: 420px; color: var(--muted)}
+.welcome-mark {height: 55px; width: 55px}
+.project-heading, .section-heading {display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 15px; min-width: 0}
+.project-heading {margin-bottom: 19px}
+.project-heading h1 {font-size: clamp(33px, 3.55vw, 54px); letter-spacing: -.059em; font-weight: 690; margin: 6px 0 3px}
+.project-heading p, .section-heading p {color: var(--muted); font-size: 14px}
+.breadcrumb {display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; font-weight: 650}
+.heading-actions, .inline-actions, .title-with-status, .canvas-heading {display: flex; flex-wrap: wrap; align-items: center; gap: 8px}
+.delete-project {color: #8b352f}
+.project-tabs {display: flex; flex-wrap: wrap; gap: 8px; padding: 0 0 9px; border-bottom: 1px solid var(--line); margin-bottom: 23px}
+.project-tabs button {border-color: transparent; background: transparent; padding-inline: 11px}
+.project-tabs button[aria-current] {color: #0b6154; border-color: #b9dacf; background: #e3f2e9}
+.section-heading {margin: 0 0 17px}
+.section-heading h2 {font-size: 26px; letter-spacing: -.035em}
+.section-heading p {margin-top: 6px}
+.empty-panel {display: grid; justify-items: center; gap: 9px; text-align: center; padding: 42px 22px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; color: var(--teal)}
+.empty-panel p {color: var(--muted); font-size: 14px}
+.empty-panel h3 {color: var(--ink)}
+.record-list {list-style: none; padding: 0; margin: 0; border: 1px solid var(--line); border-radius: 11px; background: var(--paper)}
+.record-list li {display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; min-width: 0; padding: 11px 13px; gap: 8px; color: var(--muted); font-size: 13px}
+.record-list li + li {border-top: 1px solid var(--line)}
+.record-list button {border-color: transparent; font-size: 15px; color: var(--teal); overflow-wrap: anywhere; text-align: left}
+.record-list button[aria-current] {color: #10584e; background: var(--soft-teal)}
+.record-list li > span:nth-child(2) {margin-left: auto}
+.status-chip {display: inline-block; border-radius: 20px; background: #e9edf0; color: #354a56; padding: 5px 9px; font-size: 12px; font-weight: 700; line-height: 1.1; white-space: nowrap}
+.status-chip.stale, .status-chip.changes_requested {background: #fff0d6; color: #794309}
+.status-chip.approved, .status-chip.merged {background: var(--soft-teal); color: #115d50}
+.status-chip.in_review, .status-chip.analysed {background: #e6eef9; color: #285581}
+.back-button {margin: -10px 0 6px}
+.canvas-heading {margin: 0 0 10px; justify-content: space-between; scroll-margin-top: 12px}
+.segmented {display: flex; gap: 3px; padding: 3px; border-radius: 10px; background: #e9efea}
+.segmented button {min-height: 34px; padding-inline: 11px; border-color: transparent; background: transparent}
+.segmented button[aria-pressed="true"] {background: #fff; border-color: #d0ddd6; color: #155d53}
+.banner, .loading, .notice, .draft-indicator, .inline-note {border: 1px solid #cfdfd9; border-radius: 9px; margin: 0 0 14px; padding: 11px 13px; font-size: 14px; color: #315752; background: #edf6f0}
+.banner {display: flex; gap: 9px; align-items: start}
+.banner > svg {flex-shrink: 0; margin-top: 2px}
+.banner p {margin: 3px 0 0}
+.banner button {margin-block: 8px 0}
+.banner.warning, .draft-indicator {background: #fff5de; color: #75450f; border-color: #edd8b0}
+.banner.error {background: #fff0ed; color: #882f28; border-color: #eac7bf}
+.notice, .loading, .inline-note {display: flex; justify-content: space-between; align-items: center; gap: 8px}
+.notice {padding-block: 5px}
+.notice .icon-button {min-height: 31px; width: 31px; border-color: transparent; background: transparent}
+.loading {justify-content: start}
+.loading svg {animation: spin .8s linear infinite}
+@keyframes spin {to {transform: rotate(1turn)}}
+@media (prefers-reduced-motion: reduce) {.loading svg {animation: none}}
+.registry-host {border: 0; padding: 0; margin: 0; min-width: 0}
+.feedback-text {white-space: pre-wrap; overflow-wrap: anywhere}
+.history-snapshot {margin-top: 22px}
+.history-snapshot > h3 {margin-bottom: 10px}
+dialog {width: min(550px, calc(100% - 32px)); max-height: calc(100% - 38px); padding: 23px; border: 1px solid #c7d7cf; border-radius: 15px; background: var(--paper); color: var(--ink); box-shadow: 0 17px 70px #0b1f2966; overflow: auto}
+dialog::backdrop {background: #1728308c}
+dialog header {display: flex; justify-content: space-between; align-items: start; gap: 10px; margin-bottom: 10px}
+dialog h2 {font-size: 24px; letter-spacing: -.03em}
+dialog h3 {font-size: 14px; margin-top: 13px}
+dialog p {font-size: 14px; color: var(--muted); margin: 10px 0}
+dialog pre, .freeze-list {margin: 6px 0 10px; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; background: #f5f7f4; overflow: auto; max-height: 215px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px}
+dialog ul {padding-inline-start: 1.25em}
+.freeze-list ul {margin-bottom: 0}
+.dialog-actions {display: flex; justify-content: end; gap: 7px; flex-wrap: wrap; margin-top: 17px}
+@media(max-width: 850px) {
+  .workspace {grid-template-columns: minmax(0, 1fr)}
+  .sidebar {padding: 13px 17px; border-right: 0; border-bottom: 1px solid var(--line)}
+  .sidebar-title {margin-bottom: 6px; padding: 0}
+  .sidebar nav {display: flex; flex-wrap: wrap}
+  .sidebar .project-link {min-width: min(100%, 145px)}
+  .signin-layout {grid-template-columns: 1fr; max-width: 650px; padding-top: 18px}
+  .signin-story h1 {font-size: clamp(45px, 9vw, 75px)}
+}
+@media(max-width: 450px) {
+  .topbar-right .local-label, .sign-in-diagram {display: none}
+  .project-tabs {gap: 3px}
+  .project-tabs button {font-size: 12px; padding-inline: 6px; gap: 4px}
+  .project-tabs svg {width: 14px; height: 14px}
+  .record-list li > span:nth-child(2) {margin-left: 0}
+}
