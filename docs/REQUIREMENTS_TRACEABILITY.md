@@ -36,6 +36,6 @@ Source of truth: Frigga Cloud technical assessment email (15 December 2026, orig
 | Validation/errors/conventions/test/debug | VERIFIED in scoped tests, with limits in [security audit](SECURITY_AUDIT.md) and [final audit](FINAL_AUDIT.md) |
 | Practical problem, core workflow, screenshots, docs and run instructions | VERIFIED locally via README, PRD, demo and evidence |
 | Actual Code0 3–5 activities | VERIFIED, three observed extension answers with tests and rejection of incorrect advice in [Code0 evidence](CODE0_EXPERIENCE.md) |
-| Public GitHub URL and CI | BLOCKED pending human publication authorisation and hosted CI |
+| Public GitHub URL and CI | VERIFIED, public repository and successful first hosted workflow (see STATE) |
 | Independent owner explanation | PARTIAL, walkthrough/interview prepared; human proficiency requires demonstration |
 | Submission before deadline | BLOCKED, owner-controlled submission |

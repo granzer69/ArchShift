@@ -11,7 +11,7 @@
 - [x] Tracked file and targeted credential-pattern review; source snapshots exclude ignored local token, database and caches
 - [ ] Owner walkthrough and understanding confirmation
 - [x] Explicit human authorisation to publish the reviewed source and verify GitHub Actions
-- [ ] Public GitHub repository and hosted CI
+- [x] [Public GitHub repository](https://github.com/granzer69/ArchShift) and [successful hosted verification](https://github.com/granzer69/ArchShift/actions/runs/50109526236)
 - [ ] Owner-authorized submission before deadline
 
 Final verdict **CONDITIONAL**. No score is guaranteed. Rubric: 25 implementation / 20 quality / 15 problem solving / 15 AI / 10 testing / 10 docs / 5 understanding.
