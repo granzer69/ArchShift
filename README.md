@@ -82,7 +82,6 @@ React/Vite and React Flow provide the editor. Express validates requests through
 - [Limitations](docs/LIMITATIONS.md)
 - [Competitive research](docs/COMPETITIVE_RESEARCH.md)
 - [Implementation walkthrough](docs/IMPLEMENTATION_WALKTHROUGH.md)
-- [Interview preparation](docs/INTERVIEW_PREPARATION.md)
 - [Requirements traceability](docs/REQUIREMENTS_TRACEABILITY.md)
 - [Final audit](docs/FINAL_AUDIT.md)
 - [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
@@ -108,6 +107,6 @@ npx playwright install chromium
 npm run verify
 ```
 
-Local and [hosted CI verification](https://github.com/granzer69/ArchShift/actions/runs/50109526236) passed the strict build, 45 automated tests, and two browser workflows. Tests use a temporary real MongoDB instance. The browser check requires loopback access and port 3017, separate from the local app on port 3000. The supplied GitHub Actions workflow runs the verification commands.
+Local and [hosted CI verification](https://github.com/granzer69/ArchShift/actions/workflows/verify.yml) passed the strict build, 45 automated tests, and two browser workflows. Tests use a temporary real MongoDB instance. The browser check requires loopback access and port 3017, separate from the local app on port 3000. The supplied GitHub Actions workflow runs the verification commands.
 
 Findings depend on model accuracy. Optional paths represent possible exposure. Recommendations identify tests to run. No runtime failure probabilities are calculated. See release status in [STATE](docs/STATE.md).

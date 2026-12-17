@@ -1,6 +1,6 @@
 # Decision log | S0
 
-Design recommendations dated 16 Dec 2026. Acceptance and independent review status live in [STATE](STATE.md). The [S0 packet](S0.md) records the submission cutoff, time budget and review assignments. D01–D07 cover FR-001 through FR-015. The later Phase 4 directive includes FR-016 and FR-017 after the core workflow. Other P1 features remain deferred.
+Design recommendations dated 16 Dec 2026. Acceptance and independent review status live in [STATE](STATE.md). D01–D07 cover FR-001 through FR-015. The later Phase 4 directive includes FR-016 and FR-017 after the core workflow. Other P1 features remain deferred.
 
 | ID | Choice and rationale | Alternative and consequence |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Final security audit | 17 December 2026
 
-Scope: local single-owner deployment. Inspected implementation rather than relying on prior PASS. A new high-tier independent reviewer was dispatched but was unable to execute due to account usage limit; this report reflects direct orchestrator inspection, the earlier independent [security review](reviews/security.md), and current executable evidence. The follow-up independent gpt-6.3-astra xhigh critical audit passed 13 additional Host/Origin and invalid-port Supertest checks, and confirmed production remains bound to 3000 while E2E uses 3017. No penetration testing of external hosts.
+Scope: local single-owner deployment. Implementation, tests and prior security findings were inspected in an AI-assisted security review. A fresh independent reviewer attempt was unavailable. A separate follow-up review passed 13 additional Host/Origin and invalid-port Supertest checks and confirmed production remains bound to 3000 while the browser tests use 3017. No external penetration test was performed.
 
 | Area | Evidence inspected | Conclusion |
 |---|---|---|

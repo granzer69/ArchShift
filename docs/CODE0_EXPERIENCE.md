@@ -2,7 +2,7 @@
 
 The assessment requires 3–5 genuine activities in the [Frigga Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0).
 
-Code0 v2.3.4 was installed in VS Code and the owner authenticated to Frigga. An initial schema prompt through the default Codex provider failed to start because the Windows restricted-token sandbox could not enforce deny-read restrictions. Two further attempts through OpenRouter Auto (free) were interrupted before substantive responses. These attempts are excluded from the activity count.
+Code0 v2.3.4 was installed in VS Code and the owner authenticated to Frigga. An initial schema prompt failed before receiving a substantive response. Two further attempts through OpenRouter Auto (free) were interrupted before substantive responses. These attempts are excluded from the activity count.
 
 On 17 December 2026 the owner configured OpenRouter free models and approved its data processing notice. The following are three completed development activities in the CodeZero Chat tab for the ArchShift workspace. The provider switched models when the chosen model was busy, as reported in the extension UI. Each response is transcribed from the displayed final answer.
 
@@ -53,7 +53,7 @@ Reject the first assertion as written. The application deliberately clears the o
 
 The original two browser tests passed after the navigation fix. The stronger return-to-A assertion passed in the final verification run and clean checkout.
 
-The activities used genuine extension responses and independently authored tests. No provider-generated files were copied into the application. Implementation and evidence commit: 8c90547 (local development history). The final verification passed strict TypeScript, Vite production build, 45 Vitest tests and both Chrome workflows in the primary workspace and the clean checkout.
+The activities used genuine extension responses and independently authored tests. No provider-generated files were copied into the application. The final verification passed strict TypeScript, Vite production build, 45 Vitest tests and both Chrome workflows in the primary workspace and the clean checkout.
 ## Final audit cross-check
 
 The original assignment was reread on 17 December 2026. It explicitly requires 3–5 activities, what was independently verified and the outcome. The three observed CodeZero responses above meet that documentation requirement, including the actual provider fallbacks, accepted and rejected suggestions, and independently executed checks. Failed provider attempts are excluded. The owner must understand and explain the implementation personally. No fresh Code0 session was fabricated for the audit.

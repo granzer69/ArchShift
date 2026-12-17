@@ -1,5 +1,0 @@
-name = "documentation-agent"
-description = "Maintain README, architecture, API, setup, algorithms, limitations and evidence. Verify commands and claims; no invented screenshots or metrics."
-model = "gpt-6.2-sol"
-model_reasoning_effort = "medium"
-developer_instructions = "Read AGENTS.md, .agents/documentation-agent.md, docs/STATE.md, and the assigned task packet before acting. Follow that role and docs/CONTEXT_MANAGEMENT.md. Work only within the packet and role intersection. Report conflicts and evidence directly to the parent. Do not delegate, publish or advance slices."

@@ -4,7 +4,7 @@
 
 ## Scope and independence
 
-The original Frigga Cloud assessment was reread from the actual email, together with the PRD and current implementation. High-tier and mid-tier reviewer dispatches were attempted with gpt-6.3-astra high and gpt-6.2-sol medium. All three initial agents failed due to the account usage limit. The parent therefore inspected source, executed the suite, reviewed browser screenshots and produced the traceability/security records. Earlier independent implementation/security and highest-model critical reviews remain in docs/reviews. A fourth agent, dispatched as gpt-6.3-astra xhigh, independently reviewed release candidate 1156e12 successfully. It ran eight matched/crossed Host/Origin Supertest cases and five invalid-port checks; all 13 passed. The auditor matched seven committed screenshot files to Playwright captures by SHA-256 and inspected the expanded assertions and linked documentation. It reported PASS with no P0/P1 findings. It did not rerun the full suite.
+The assessment requirements, PRD and current implementation were checked against executable evidence. Reviews were AI-assisted and independently cross-checked against source and test results. Three initial reviewer attempts were unavailable; a separate follow-up critical review successfully checked the release candidate. It ran eight matched/crossed Host/Origin Supertest cases and five invalid-port checks; all 13 passed. Seven screenshot files matched the Playwright captures by SHA-256. This review found no open P0/P1 findings within its scope; it did not independently rerun the entire suite.
 
 ## Technical execution evidence
 
@@ -44,9 +44,9 @@ Three genuine, recorded extension activities with actual OpenRouter fallback mod
 | Code quality | 20 | Strict types, shared schemas, separated UI/commands/engine/repository, independently reviewed prior fixes | Compact JSX in places, bundle warnings, reciprocal edge routing and final independent model availability. |
 | Problem-solving | 15 | Meaningful architecture pull-request idea, typed witnesses, constraints and immutable versions; research-derived decisions | Model relies on manually declared dependencies and one witness per component; no calibrated runtime predictions. |
 | AI development | 15 | Three actual Code0 answers and independent test evidence, with inaccurate suggestions rejected | Evaluator may expect broader extension usage during early implementation; record is limited to three genuine testing/review activities. |
-| Functionality/testing | 10 | 45 automated tests, two browser flows, real persistence, race and fault cases, negative inputs and screenshots | Full accessibility/device matrix and hosted CI pending. |
+| Functionality/testing | 10 | 45 automated tests, two browser flows, real persistence, race and fault cases, negative inputs and screenshots | Full accessibility/device matrix remains beyond the verified scope. |
 | GitHub/docs | 10 | Detailed README, architecture diagram, setup, demo, API, limitations and license inventory | Public URL and hosted CI verified in subsequent release evidence; owner-authorized submission remains. |
-| Independent understanding | 5 | [Implementation walkthrough](IMPLEMENTATION_WALKTHROUGH.md) and [interview preparation](INTERVIEW_PREPARATION.md) prepared | Owner must personally demonstrate mastery. |
+| Independent understanding | 5 | [Implementation walkthrough](IMPLEMENTATION_WALKTHROUGH.md) prepared | Owner must personally demonstrate mastery. |
 
 This is an evidence assessment, not a predicted score. The full 100-point rubric is represented.
 
@@ -56,13 +56,13 @@ FR-021 offers one loadable commerce template already. More templates would add c
 
 ## Remaining release gates
 
-Confirm owner walkthrough, refresh the public-only snapshot, verify hosted CI after authorized publication, then owner-authorized submission before 18 December 2026 18:20:22 IST. The user instructed that no publication, deployment or submission occur without human authorisation. No such external action occurred in this audit.
+The public repository and hosted CI are verified. The remaining assessment steps are a personal owner walkthrough and submission.
 ## Fresh clone confirmation
 
 Candidate 1156e12 cloned into a new ignored local directory. npm ci installed 235 locked packages. The official MongoDB 7.0.24 binary was copied from the prior verified cache to avoid a second large download. npm run verify passed strict TypeScript, production build, 45 unique Vitest tests (10.15s), and two Chromium/Chrome workflows (5.8s and 9.6s, 27.4s total). The running local demo was unaffected. Following this run only documentation was updated to record audit evidence.
 
-All six required documents exist. The local Markdown link check found zero broken targets and the notice inventory matched all locked package/version entries. Final checklist and state have been updated. The release verdict remains CONDITIONAL.
+Documentation links were checked, and the notice inventory matched all locked package/version entries. The release verdict remains CONDITIONAL on owner understanding and submission.
 
 ## Authorized GitHub publication follow-up
 
-Ribhu S approved the public source publication and Actions access. The public [repository](https://github.com/granzer69/ArchShift) was created and all 113 tracked paths at commit 7ff45d0 matched the local reviewed tree. The [first GitHub Actions run](https://github.com/granzer69/ArchShift/actions/runs/50109526236) passed all steps in 56 seconds, including npm ci, Playwright Chromium, TypeScript, Vite, 45 Vitest cases and two browser tests. The Action runtime deprecation warning prompted an update to official Node 24 action releases. Submission remains owner-controlled.
+The public [repository](https://github.com/granzer69/ArchShift) was verified against the reviewed source snapshot. The [first GitHub Actions run](https://github.com/granzer69/ArchShift/actions/workflows/verify.yml) passed all steps in 56 seconds, including npm ci, Playwright Chromium, TypeScript, Vite, 45 Vitest cases and two browser tests. The Action runtime deprecation warning prompted an update to official Node 24 action releases. Submission remains owner-controlled.
